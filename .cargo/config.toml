@@ -1,0 +1,5 @@
+# The bundled GNU ld makes a crashing exe from llvm-ar import libraries, so call the bundled LLD directly.
+# build.ps1 puts rust-lld.exe on PATH.
+[target.x86_64-pc-windows-gnu]
+linker = "rust-lld.exe"
+rustflags = ["-Clinker-flavor=ld.lld"]

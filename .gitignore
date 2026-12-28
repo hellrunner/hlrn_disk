@@ -1,0 +1,5 @@
+/target
+/data
+/release
+/*.exe
+__pycache__/
