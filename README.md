@@ -2,6 +2,9 @@
 <h1 align="center">hlrn_disk</h1>
 <p align="center">Здоровье дисков и быстрая проверка скорости в одном окне. Вместо двух программ и таблиц с цифрами - понятный ответ.</p>
 <p align="center"><a href="https://github.com/hellrunner/hlrn_disk/releases/latest"><b>Скачать</b></a> · один exe, без установки · Windows 10 и 11, 64 бита</p>
+<p align="center">
+  <a href="https://github.com/hellrunner/hlrn_disk/actions/workflows/build.yml"><img src="https://github.com/hellrunner/hlrn_disk/actions/workflows/build.yml/badge.svg" alt="Сборка"></a>
+</p>
 
 ![Диск](docs/disk.png)
 
